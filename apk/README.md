@@ -1,3 +1,17 @@
+# JejakPOS v3.9 — foto dobel di halaman POI
+
+`JejakPOS-arm64-v3.9.apk` (versionName 3.9, versionCode 11, ARM64) memperbaiki foto yang sama tampil dua kali:
+- P02 Sejarah Pos Indonesia: foto terakhir (`p02_07`) muncul lagi sebagai `p02_12` (salinan dengan nama lain), dan galeri memuat `p02_08` yang sama dengan `p02_10`. Salinan dihapus dari tampilan.
+- P09 Koleksi Kotak Pos: `p09_03` di bagian "Cara Kerja Brievenbus" sama dengan `p09_01` di "Sejarah Brievenbus". Salinan dihapus.
+
+File fotonya tetap ada di assets karena dipakai sebagai referensi computer vision. Tes baru `test/poi_duplicate_images_test.dart` menjaga agar foto identik tidak tampil bersamaan di satu POI.
+
+Tanda tangan sama dengan v3.8 (debug key repo), jadi bisa dipasang sebagai pembaruan di atas v3.8. Build dengan JDK 21 (perintah sama seperti v3.7, `--build-name=3.9 --build-number=11`).
+
+Validasi: `flutter analyze` tanpa error (4 info gaya kode lama), `flutter test` 225 tes lulus. Ukuran 101571573 byte. SHA-256: `46a018cf501f698aa2e3e545bfc73a9cca9a2555db132861a2ab8c549e9cc15a`. Belum diuji langsung di perangkat fisik.
+
+---
+
 # JejakPOS v3.8 — perbaikan defek DF-01 s.d. DF-11
 
 `JejakPOS-arm64-v3.8.apk` (versionName 3.8, versionCode 10, ARM64) berisi perbaikan semua defek dari "Rangkuman Defek dan Retest". Rincian akar masalah, solusi (RP-01 s.d. RP-11), dan skenario retest ada di [docs/PERBAIKAN_DEFEK.md](../docs/PERBAIKAN_DEFEK.md).

@@ -43,3 +43,14 @@ Tes otomatis memakai kamera, GPS, dan TTS tiruan. Mohon retest manual di perangk
 GPS palsu ke area museum (DF-01), kamera ke objek bukan POI (DF-02), suara TTS jeda/lanjut (DF-03),
 tolak izin kamera di Photo Studio (DF-04), tutup paksa app setelah Akhiri kunjungan (DF-05),
 dan rasio kamera depan di Photo Studio (DF-10).
+
+## Tambahan v3.9: foto tampil dua kali
+
+| Lokasi | Akar masalah | Perbaikan |
+|---|---|---|
+| P02 Sejarah Pos Indonesia | `p02_12.jpg` adalah salinan visual `p02_07.jpg` (foto terakhir), dan `p02_08.jpg` salinan `p02_10.jpg` di galeri. Path berbeda sehingga tidak terdeteksi sebagai duplikat. | `p02_12` dan `p02_08` dihapus dari daftar foto POI dan section. |
+| P09 Koleksi Kotak Pos | `p09_03.jpg` (section "Cara Kerja Brievenbus") salinan visual `p09_01.jpg` (section "Sejarah Brievenbus"). | `p09_03` dihapus; section "Cara Kerja" kini hanya teks. |
+
+Duplikat yang dipertahankan karena alasan jelas: foto sampul (foto pertama POI) tampil juga di deretan foto section (sampul dipotong 3:2, deretan menampilkan foto utuh); gambar Penny Black dipakai sebagai foto materi P07 dan prangko koleksi P05 (konteks berbeda).
+
+Retest: `test/poi_duplicate_images_test.dart` memeriksa tiap POI (path ganda dalam section, foto sama di dua section, dan grup salinan visual hasil perceptual hash). Tes gagal pada data lama (P02, P09) dan lulus setelah perbaikan.

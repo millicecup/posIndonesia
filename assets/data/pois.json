@@ -125,11 +125,9 @@
         "assets/images/pois/p02_05.jpg",
         "assets/images/pois/p02_06.jpg",
         "assets/images/pois/p02_07.jpg",
-        "assets/images/pois/p02_08.jpg",
         "assets/images/pois/p02_09.jpg",
         "assets/images/pois/p02_10.jpg",
-        "assets/images/pois/p02_11.jpg",
-        "assets/images/pois/p02_12.jpg"
+        "assets/images/pois/p02_11.jpg"
       ],
       "audio": "assets/audio/p02_narasi.wav",
       "contentTypes": [
@@ -175,7 +173,6 @@
             "assets/images/pois/p02_05.jpg",
             "assets/images/pois/p02_06.jpg",
             "assets/images/pois/p02_11.jpg",
-            "assets/images/pois/p02_12.jpg",
             "assets/images/pois/p02_07.jpg"
           ]
         },
@@ -867,8 +864,7 @@
       ],
       "images": [
         "assets/images/pois/p09_01.jpg",
-        "assets/images/pois/p09_02.jpg",
-        "assets/images/pois/p09_03.jpg"
+        "assets/images/pois/p09_02.jpg"
       ],
       "audio": null,
       "contentTypes": [
@@ -912,9 +908,7 @@
         {
           "title": "Cara Kerja Brievenbus",
           "body": "Petugas menggunakan alat khusus bernama Knikker Inrichting untuk mengosongkan kotak tanpa menyentuh surat secara langsung. Kotak pos ini dikosongkan sebanyak tiga kali sehari agar surat-surat dapat segera diproses dan dikirimkan kepada penerimanya.",
-          "images": [
-            "assets/images/pois/p09_03.jpg"
-          ]
+          "images": []
         }
       ],
       "contentSource": "Repo content/poi-dataset (description.md, quiz.json, album_perangko), tim konten JejakPOS; sebelumnya Dokumen Sprint 2 (PB06)",
